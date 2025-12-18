@@ -1,6 +1,7 @@
 import asyncio
-import aiohttp
 from time import perf_counter
+
+import aiohttp
 
 urls = {"https://www.yandex.com", "https://www.google.com", "https://www.python.org"}
 
